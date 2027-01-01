@@ -27,6 +27,42 @@
 
 const ALL_PRODUCTS = [
   {
+    id: "mintcami01",
+    name: { en: "Twist-Front V-Neck Fitted Cami", zh: "扭結V領修身吊帶背心" },
+    category: "top",
+    season: "ss",
+    price: 69,
+    badge: { en: "New", zh: "新品" },
+    stock: "preorder",
+    colors: [
+      { en: "Mint Green", zh: "薄荷綠" },
+    ],
+    sizes: ["S", "M", "L", "XL"],
+    measurements: {
+      cols: [
+        { en: "Suggested weight", zh: "建議體重" },
+      ],
+      rows: {
+        "S": ["40–45kg"],
+        "M": ["45.5–52.5kg"],
+        "L": ["53–60kg"],
+        "XL": ["60.5–67.5kg"],
+      },
+      note: { en: "Supplier's weight guide. Slim, stretchy fit — size up if you're at the top of a range.", zh: "供應商建議體重。修身彈力版型，接近上限建議選大一碼。" },
+    },
+    fabric: { en: "Soft stretch fabric (90–95% polyester)", zh: "柔軟彈力面料（聚酯纖維 90–95%）" },
+    care: { en: "Hand wash cold or machine wash gently in a laundry bag; hang to dry.", zh: "冷水手洗或放洗衣袋輕柔機洗，掛起晾乾。" },
+    image: "https://turtlehk.github.io/al-assets/images/mintcami-1.jpg",
+    images: [
+      "https://turtlehk.github.io/al-assets/images/mintcami-1.jpg",
+      "https://turtlehk.github.io/al-assets/images/mintcami-2.jpg",
+      "https://turtlehk.github.io/al-assets/images/mintcami-3.jpg",
+      "https://turtlehk.github.io/al-assets/images/mintcami-4.jpg",
+      "https://turtlehk.github.io/al-assets/images/mintcami-5.jpg",
+    ],
+    description: { en: "Fresh mint cami with a flattering V-neck, a soft twist at the centre and a curved seam under the bust. Full length, so it tucks in neatly — wear it solo in summer or under a cardigan. Colour may vary slightly with lighting.", zh: "清新薄荷綠吊帶背心，V 領配胸前扭結同弧形拼縫，顯瘦又有女人味。正常長度唔會露腰，夏天單穿、天涼襯開衫都得。不同光線下顏色或有輕微差異。" },
+  },
+  {
     id: "bowclogs01",
     name: { en: "Fleece-Lined Faux-Fur Bow Clogs", zh: "毛絨蝴蝶結加絨圓頭懶人鞋（內增高）" },
     category: "shoe",

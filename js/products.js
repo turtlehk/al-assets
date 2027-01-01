@@ -175,7 +175,7 @@ const ALL_PRODUCTS = [
     name: { en: "Fold-Over Buckle Knee-High Boots", zh: "反摺釦帶套筒長靴" },
     category: "shoe",
     season: "aw",
-    price: 144,
+    price: 170,
     badge: { en: "New", zh: "新品" },
     stock: "preorder",
     colors: [

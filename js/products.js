@@ -27,6 +27,30 @@
 
 const ALL_PRODUCTS = [
   {
+    id: "flapjacket01",
+    name: { en: "Stand-Collar Flap-Front Faux-Leather Jacket", zh: "立領翻蓋寬鬆短款皮衣外套（連腰帶）" },
+    category: "top",
+    season: "aw",
+    price: 167,
+    badge: { en: "New", zh: "新品" },
+    stock: "preorder",
+    colors: [
+      { en: "Coffee Brown", zh: "咖啡色" },
+      { en: "Black", zh: "黑色" },
+    ],
+    sizes: ["S", "M", "L", "XL"],
+    fabric: { en: "PU faux leather with a pebbled grain, lined", zh: "PU 仿皮（荔枝紋），有內裡" },
+    care: { en: "Wipe clean with a damp cloth. Do not machine wash, bleach or tumble dry; keep away from heat and direct sun; store on a hanger.", zh: "以濕布輕抹清潔；勿機洗、勿漂白、勿烘乾；避免高溫及暴曬；用衣架吊掛收納。" },
+    image: "https://turtlehk.github.io/al-assets/images/flapjacket-1.jpg",
+    images: [
+      "https://turtlehk.github.io/al-assets/images/flapjacket-1.jpg",
+      "https://turtlehk.github.io/al-assets/images/flapjacket-2.jpg",
+      "https://turtlehk.github.io/al-assets/images/flapjacket-3.jpg",
+      "https://turtlehk.github.io/al-assets/images/flapjacket-4.jpg",
+    ],
+    description: { en: "A roomy cropped biker with attitude: zip the collar up tall or fold it down, snap the asymmetric flap open or closed, and cinch the elastic hem with the built-in belt. Pebbled faux leather with a soft sheen. Loose fit — message us if you'd like help choosing a size. The brown may look slightly redder under warm light.", zh: "寬鬆短版機車皮衣：領口可以拉高做立領，又可以反低做大翻領；前襟翻蓋開合兩種著法，衫腳橡筋連腰帶，一索即刻有腰線。荔枝紋 PU 皮質感好、光澤柔和。版型偏寬鬆，想揀啱尺碼可以 WhatsApp 問我們。咖啡色在暖光下會略帶紅調。" },
+  },
+  {
     id: "mintcami01",
     name: { en: "Twist-Front V-Neck Fitted Cami", zh: "扭結V領修身吊帶背心" },
     category: "top",

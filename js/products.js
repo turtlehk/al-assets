@@ -274,7 +274,7 @@ const ALL_PRODUCTS = [
     name: { en: "Relaxed Lapel Wool-Feel Mid-Length Coat", zh: "寬鬆翻領仿毛呢中長款大衣" },
     category: "top",
     season: "aw",
-    price: 638,
+    price: 300,
     badge: { en: "New", zh: "新品" },
     stock: "preorder",
     colors: [
